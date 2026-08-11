@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>ElectroHome | Premium Electronics & Modern Furniture</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo"><i class="fa-solid fa-bolt"></i> Electro<span>Home</span></div>
+    <ul class="nav-links">
+      <li><a href="#electronics">Electronics</a></li>
+      <li><a href="#furniture">Furniture</a></li>
+      <li><a href="#combos">Combo Offers</a></li>
+      <li><a href="#contact" class="btn-nav">Contact Us</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">One-Stop Lifestyle Store</span>
+      <h1>Upgrade Your Tech & Elevate Your Living Space</h1>
+      <p>Discover top-tier smart electronics and handcrafted furniture designed for modern comfort.</p>
+      <div class="hero-buttons">
+        <a href="#electronics" class="btn btn-primary"><i class="fa-solid fa-laptop"></i> Shop Electronics</a>
+        <a href="#furniture" class="btn btn-secondary"><i class="fa-solid fa-couch"></i> Explore Furniture</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="electronics" class="section">
+    <div class="section-title">
+      <h2>Smart Electronics & Gadgets</h2>
+      <p>Latest tech appliances, home entertainment, and personal devices.</p>
+    </div>
+    <div class="grid-container">
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-tv"></i></div>
+        <h3>4K Ultra HD Smart TVs</h3>
+        <p>Immersive displays, Dolby Atmos sound, and seamless smart streaming features.</p>
+        <a href="#contact" class="btn-card">Get Best Price</a>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+        <h3>Home Appliances</h3>
+        <p>Energy-efficient refrigerators, washing machines, and smart kitchen solutions.</p>
+        <a href="#contact" class="btn-card">Get Best Price</a>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-laptop"></i></div>
+        <h3>Laptops & Accessories</h3>
+        <p>High-performance laptops for work, gaming, and everyday productivity.</p>
+        <a href="#contact" class="btn-card">Get Best Price</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="furniture" class="section bg-light">
+    <div class="section-title">
+      <h2>Modern & Comfortable Furniture</h2>
+      <p>Quality sofa sets, dining units, and ergonomic home-office essentials.</p>
+    </div>
+    <div class="grid-container">
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-couch"></i></div>
+        <h3>Living Room Sofas</h3>
+        <p>Premium fabric and leatherette recliners, L-shaped sectional sofas, and couches.</p>
+        <a href="#contact" class="btn-card">Explore Catalog</a>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-bed"></i></div>
+        <h3>Bedroom Sets</h3>
+        <p>King & Queen wooden beds, fitted wardrobes, and orthopaedic mattresses.</p>
+        <a href="#contact" class="btn-card">Explore Catalog</a>
+      </div>
+      <div class="card">
+        <div class="card-icon"><i class="fa-solid fa-chair"></i></div>
+        <h3>Office Desks & Chairs</h3>
+        <p>Ergonomic chairs, height-adjustable desks, and modern study tables.</p>
+        <a href="#contact" class="btn-card">Explore Catalog</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-title">
+      <h2>Visit Our Showroom or Request a Call</h2>
+      <p>Let us know what you're looking for, and we'll send you exclusive store deals!</p>
+    </div>
+    <div class="contact-container">
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you for your inquiry! We will contact you shortly.');">
+        <input type="text" placeholder="Full Name" required />
+        <input type="tel" placeholder="Phone Number" required />
+        <select required>
+          <option value="" disabled selected>Interested In?</option>
+          <option value="electronics">Electronics & Appliances</option>
+          <option value="furniture">Furniture</option>
+          <option value="both">Home Package (Electronics + Furniture)</option>
+        </select>
+        <textarea rows="4" placeholder="Mention specific products or questions..."></textarea>
+        <button type="submit" class="btn btn-primary">Request Inquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 ElectroHome Electronics & Furniture. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
